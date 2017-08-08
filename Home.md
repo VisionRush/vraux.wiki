@@ -2,7 +2,7 @@ Welcome to the vraux wiki!
 
 # 功能明细
 
-* File System Operation
+* File System
 * System
 * String Process
 * AI
@@ -21,12 +21,12 @@ To Be Continued
 
 <br/>
 
-## VRAUX: File System Operation
+## VRAUX: File System
 
 function prototype                        | status      | developer  | details
 ------------------                        | ------      | ---------  | -------
-string CheckFileType(string filepath)     | notstarted	|            |
-int CheckFileOccupancy(string filepath)   | notstarted	|            |
+string CheckFileType(string filepath)     | notstarted	|            | <a href="https://github.com/VisionRush/vraux/wiki/Dev-Log:-FileSystem#CheckFileType">details</a>
+int CheckFileOccupancy(string filepath)   | notstarted	|            | <a href="https://github.com/VisionRush/vraux/wiki/Dev-Log:-FileSystem#CheckFileOccupancy">details</a>
 
 <br/>
 
