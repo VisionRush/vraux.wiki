@@ -25,8 +25,8 @@ To Be Continued
 
 function prototype                        | status      | developer  | details
 ------------------                        | ------      | ---------  | -------
-string CheckFileType(string filepath)     | notstarted	|            | <a href="https://github.com/VisionRush/vraux/wiki/Dev-Log:-FileSystem#CheckFileType">details</a>
-int CheckFileOccupancy(string filepath)   | notstarted	|            | <a href="https://github.com/VisionRush/vraux/wiki/Dev-Log:-FileSystem#CheckFileOccupancy">details</a>
+string CheckFileType(string filepath)     | notstarted	|            | <a href="https://github.com/VisionRush/vraux/wiki/Dev-Log:-FileSystem/#CheckFileType">details</a>
+int CheckFileOccupancy(string filepath)   | notstarted	|            | <a href="https://github.com/VisionRush/vraux/wiki/Dev-Log:-FileSystem/#CheckFileOccupancy">details</a>
 
 <br/>
 
