@@ -19,7 +19,7 @@
 <a href="#CheckFileOccupancy">函数定义：int CheckFileOccupancy(string filepath)</a>  
 功能说明：检查文件的占用情况  
 输入参数：string：文件路径  
-返回结果：int：占用情况（1-被占用，2-空闲）  
+返回结果：int：占用情况（1-被占用，0-空闲）  
 
 版本编号 | 开发人员 | 开发时间 | 版本备注
 ---|---|---|---
