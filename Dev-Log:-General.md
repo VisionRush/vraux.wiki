@@ -16,4 +16,4 @@
 
 
 ---
-[wangboNlpr](https://github.com/wangboNlpr) (wangbo@ia.cv.cn)
+[wangboNlpr](https://github.com/wangboNlpr) (wangbo@ia.ac.cn)
